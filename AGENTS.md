@@ -11,7 +11,7 @@
 - Spec git 是已註冊空殼
 - Design git 尚未建立
 - Impl git 承載模板本體
-- Module 配對以 `decision_framework_router` 的註冊表為準
+- Module 配對以 `product-scope` 的註冊表為準
 
 ---
 
@@ -26,9 +26,9 @@
 
 ## 原生工作規則
 
-- 任何改動先使用 `decision_framework_router`
-- Markdown 改動使用 `universal_writing_linter`
-- Spec 文件改動先使用 `spec_writer`
+- 任何改動先使用 `product-scope`
+- Markdown 改動使用 `doc-markdown`
+- Spec 文件改動先使用 `code-spec`
 - Header 實作改動使用 `rn-native-header`
 - 純內部重構可維持 Impl 單層
 - 對外 API 變動要同步 Spec
