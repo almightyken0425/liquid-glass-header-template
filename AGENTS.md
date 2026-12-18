@@ -11,7 +11,7 @@
 - Spec git 是已註冊空殼
 - Design git 尚未建立
 - Impl git 承載模板本體
-- Module 配對以 `product-scope` 的註冊表為準
+- 依公司 `company-impact` 核對模組配對，來源為 `~/Doc/ai-company/company_control/data/products/products_registry.md`。
 
 ---
 
